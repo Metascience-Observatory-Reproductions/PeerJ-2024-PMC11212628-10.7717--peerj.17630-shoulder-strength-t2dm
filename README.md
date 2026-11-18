@@ -11,6 +11,10 @@
 Reddy R. S., Alshahrani M. S., ALMohiza M. A., Alkhamis B. A., Tedla J. S., Kakaraparthi V. N., Koura G. M., Mukherjee D., Alnakhli H. H., Ghulam H. S. H., Alqhtani R. S. "Shoulder muscle weakness and proprioceptive impairments in type 2 diabetes mellitus: exploring correlations for improved clinical management." *PeerJ* 2024; 12: e17630.
 DOI: [10.7717/peerj.17630](https://doi.org/10.7717/peerj.17630) · Europe PMC: [PMC11212628](https://europepmc.org/article/PMC/PMC11212628)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The file is the journal's `peerj-12-17630-s001.xlsx`, listed as "Data S1 Raw Data" (sheet `Sheet1`, transcribed here as `PeerJ-2024-PMC11212628-10.7717--peerj.17630-shoulder-strength-t2dm.csv`, values unchanged). Columns: Group, Age, Gender, BMI, HbA1c Levels, Duration of Diabetes, Smoking Status, Physical Activity, Family History of Diabetes, 10 "Isometric Muscle Strength" columns and 10 "Shoulder Joint Reposition Sense" columns.
@@ -222,7 +226,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "The Deanship of Research and Graduate Studies at King Khalid University funded this work through the Large Research Project under grant number RGP2/23/45. The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
